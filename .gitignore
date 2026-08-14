@@ -53,3 +53,6 @@ next-env.d.ts
 /backend/staticfiles/
 /backend/db.sqlite3
 /backend/.env
+
+/skills
+/skills2
