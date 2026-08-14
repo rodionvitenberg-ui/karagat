@@ -1,0 +1,269 @@
+/**
+ * Menu Block Styles
+ */
+
+.block-menu {
+    padding: 5em 2.5em;
+    background-color: #f9fbf3;
+}
+
+@media screen and (max-width: 1024px) {
+    .block-menu {
+        padding: 3em 0.5em;
+    }
+}
+
+.block-menu__container {
+    max-width: 60em;
+    margin: 0 auto;
+}
+
+/* Header */
+.block-menu__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 2em;
+    margin-bottom: 3em;
+    padding-bottom: 2em;
+}
+
+@media screen and (max-width: 1024px) {
+    .block-menu__header {
+        flex-direction: column;
+        gap: 1em;
+        margin-bottom: 2em;
+        padding-bottom: 1.5em;
+    }
+}
+
+.block-menu__intro {
+    margin: 0;
+    max-width: 24em;
+    text-transform: uppercase;
+    color: var(--color-2, #03090D);
+}
+
+.block-menu__hours {
+    flex-shrink: 0;
+    text-transform: uppercase;
+}
+
+/* Content */
+.block-menu__content {
+    display: flex;
+    flex-direction: column;
+    gap: 5em;
+}
+
+@media screen and (max-width: 1024px) {
+    .block-menu__content {
+        gap: 4em;
+    }
+}
+
+/* Category (e.g., Dinner, Drinks) */
+.block-menu__category {
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+}
+
+.block-menu__category-title {
+    margin: 0;
+    font-family: var(--font-secondary, serif);
+    font-size: 2.5em;
+    font-weight: 400;
+    color: var(--color-2, #03090D);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+@media screen and (max-width: 1024px) {
+    .block-menu__category-title {
+        font-size: 1.75em;
+    }
+}
+
+/* Grid */
+.block-menu__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3em;
+}
+
+@media screen and (max-width: 1024px) {
+    .block-menu__grid {
+        grid-template-columns: 1fr;
+        gap: 2em;
+    }
+}
+
+/* Column */
+.block-menu__column {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5em;
+}
+
+@media screen and (max-width: 1024px) {
+    .block-menu__column {
+        gap: 2em;
+    }
+}
+
+/* Section */
+.block-menu__section {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.block-menu__section-title {
+    margin: 0;
+    padding-top: 0.75em;
+    border-top: 1px solid rgba(3, 9, 13, 0.1);
+    margin-bottom: 0.75em;
+    color: var(--color-2, #03090D);
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+/* Items List */
+.block-menu__items {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+/* Single Item */
+.block-menu__item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1em;
+}
+
+.block-menu__item-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25em;
+    flex: 1;
+    min-width: 0;
+}
+
+.block-menu__item-name {
+    font-size: 0.8125em;
+    font-weight: 500;
+    color: var(--color-2, #03090D);
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+}
+
+.block-menu__item-description {
+    font-size: 0.75em;
+    color: rgba(3, 9, 13, 0.6);
+    line-height: 1.4;
+}
+
+.block-menu__item-description ul {
+    list-style: none;
+    padding-left: 2.5em;
+}
+
+.block-menu__item-description ul li {
+    position: relative;
+}
+
+.block-menu__item-description ul li::before {
+    content: "";
+    width: 2px;
+    height: 2px;
+    background: currentColor;
+    border-radius: 50%;
+
+    position: absolute;
+    left: -0.6em;
+
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.block-menu__item-price {
+    font-size: 0.8125em;
+    font-weight: 500;
+    color: var(--color-2, #03090D);
+    flex-shrink: 0;
+}
+
+/* Footer */
+.block-menu__footer {
+    margin-top: 4em;
+    padding-top: 2em;
+    border-top: 1px solid rgba(3, 9, 13, 0.1);
+    text-align: center;
+}
+
+@media screen and (max-width: 1024px) {
+    .block-menu__footer {
+        margin-top: 3em;
+        padding-top: 1.5em;
+    }
+}
+
+.block-menu__footer-text {
+    margin: 0;
+    font-size: 0.6875em;
+    color: rgba(3, 9, 13, 0.5);
+    line-height: 1.6;
+    max-width: 40em;
+    margin: 0 auto;
+}
+
+.block-menu__hours-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+    text-align: left;
+}
+
+
+.block-menu__category-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1em;
+}
+
+@media screen and (max-width: 1024px) {
+    .block-menu__category-header {
+        flex-direction: column;
+        gap: 0;
+        align-items: flex-start;
+    }
+}
+
+/* Room figure — real Karagat room photos */
+.block-menu__room-figure {
+    margin: 0;
+    border-radius: 0.375em;
+    overflow: hidden;
+    aspect-ratio: 3 / 2;
+    background: rgba(3, 9, 13, 0.05);
+}
+
+.block-menu__room-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+@media screen and (max-width: 1024px) {
+    .block-menu__room-figure {
+        aspect-ratio: 16 / 10;
+    }
+}

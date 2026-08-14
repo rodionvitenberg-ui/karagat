@@ -1,0 +1,101 @@
+/**
+ * Text + Image Block Styles
+ */
+
+.block-text-image {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    height: 100vh;
+    overflow: hidden;
+    justify-content: space-between;
+    padding: 2.56em 2.75em 4.8em 2.75em;
+    color: var(--color-primary);
+}
+
+.block-card-content__video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+
+.block-card-content__figure {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+
+.block-card-content__figure img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.block-text-image__top {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.block-text-image__top-content {
+    width: 59em;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.875em;
+}
+
+/* White title sits on the photo — soft outline keeps it readable. */
+.block-text-image__title {
+    text-shadow:
+        -1px -1px 0 rgba(3, 9, 13, 0.35),
+        1px -1px 0 rgba(3, 9, 13, 0.35),
+        -1px 1px 0 rgba(3, 9, 13, 0.35),
+        1px 1px 0 rgba(3, 9, 13, 0.35),
+        0 0 1.5em rgba(3, 9, 13, 0.28),
+        0 0.15em 0.5em rgba(3, 9, 13, 0.35);
+}
+
+.block-text-image__bottom {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: flex-end;
+}   
+
+@media screen and (max-width: 1024px) {
+    .block-text-image__bottom {
+        justify-content: flex-start;
+    }
+}
+
+.block-text-image__bottom-content {
+    width: 23.75em;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.875em;
+}
+
+@media screen and (max-width: 1024px) {
+    .block-text-image {
+        position: relative;
+        height: auto;
+        min-height: 45em;
+        padding: 1.43em 0.56em 2.06em 0.56em;
+    }
+
+    .block-text-image__bottom-content {
+        gap: 0.87em;
+    }
+}

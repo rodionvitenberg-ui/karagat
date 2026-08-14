@@ -1,0 +1,194 @@
+/**
+ * Book Bar Block Styles
+ */
+
+.block-book-bar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    padding: 0 2.5em 2em;
+}
+
+@media screen and (max-width: 1024px) {
+    .block-book-bar {
+        padding: 0 0.5em 1em;
+    }
+}
+
+.block-book-bar__container {
+    display: flex;
+    align-items: stretch;
+    background-color: var(--color-1, #F8F2E5);
+    border-radius: 0.375em;
+    overflow: hidden;
+    max-width: 40em;
+    margin: 0 auto;
+}
+
+@media screen and (max-width: 1024px) {
+    .block-book-bar__container {
+        flex-direction: column;
+    }
+}
+
+/* Fields Container */
+.block-book-bar__fields {
+    display: flex;
+    flex: 1;
+    transition: background-color 0.3s ease;
+}
+
+@media screen and (max-width: 1024px) {
+    .block-book-bar__fields {
+        border-bottom: 1px solid rgba(3, 9, 13, 0.1);
+    }
+}
+
+/* Hover state for fields */
+.block-book-bar__container:hover .block-book-bar__fields {
+    background-color: var(--color-3, #C17F5E);
+}
+
+.block-book-bar__container:hover .block-book-bar__field {
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.block-book-bar__container:hover .block-book-bar__label {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.block-book-bar__container:hover .block-book-bar__input {
+    color: var(--color-1, #F8F2E5);
+}
+
+.block-book-bar__container:hover .block-book-bar__input::placeholder {
+    color: var(--color-1, #F8F2E5);
+}
+
+.block-book-bar__container:hover .block-book-bar__chevron {
+    color: var(--color-1, #F8F2E5);
+}
+
+/* Individual Field */
+.block-book-bar__field {
+    display: flex;
+    flex-direction: column;
+    padding: 0.75em 1.25em;
+    border-right: 1px solid rgba(3, 9, 13, 0.1);
+    flex: 1;
+    min-width: 0;
+    transition: border-color 0.3s ease;
+}
+
+.block-book-bar__field:last-child {
+    border-right: none;
+}
+
+@media screen and (max-width: 1024px) {
+    .block-book-bar__field {
+        padding: 0.625em 1em;
+        border-right: none;
+        border-bottom: 1px solid rgba(3, 9, 13, 0.1);
+    }
+
+    .block-book-bar__field:last-child {
+        border-bottom: none;
+    }
+}
+
+/* Label */
+.block-book-bar__label {
+    font-size: 0.625em;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: rgba(3, 9, 13, 0.5);
+    margin-bottom: 0.25em;
+    transition: color 0.3s ease;
+}
+
+/* Input Wrapper */
+.block-book-bar__input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+}
+
+/* Input */
+.block-book-bar__input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    background: transparent;
+    font-size: 0.875em;
+    font-weight: 500;
+    color: var(--color-2, #03090D);
+    padding: 0;
+    cursor: pointer;
+    font-family: var(--font-primary, sans-serif);
+    transition: color 0.3s ease;
+}
+
+.block-book-bar__input::placeholder {
+    color: var(--color-2, #03090D);
+    transition: color 0.3s ease;
+}
+
+.block-book-bar__input:focus {
+    outline: none;
+}
+
+/* Chevron Icon */
+.block-book-bar__chevron {
+    flex-shrink: 0;
+    color: var(--color-2, #03090D);
+    transition: color 0.3s ease;
+}
+
+/* Submit Button */
+.block-book-bar__submit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.25em 2em;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    font-family: var(--font-primary, sans-serif);
+    font-size: 0.75em;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--color-2, #03090D);
+    white-space: nowrap;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.block-book-bar__submit:hover {
+    background-color: var(--color-2, #03090D);
+    color: var(--color-1, #F8F2E5);
+}
+
+@media screen and (max-width: 1024px) {
+    .block-book-bar__submit {
+        width: 100%;
+        padding: 1em;
+    }
+}
+
+/* Mobile Book Now Button (shown only on mobile when header is visible) */
+@media screen and (max-width: 1024px) {
+    .block-book-bar--mobile-compact .block-book-bar__container {
+        max-width: none;
+    }
+
+    .block-book-bar--mobile-compact .block-book-bar__fields {
+        display: none;
+    }
+
+    .block-book-bar--mobile-compact .block-book-bar__submit {
+        flex: 1;
+    }
+}

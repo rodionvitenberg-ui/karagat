@@ -1,0 +1,103 @@
+/**
+ * Map Block Styles
+ */
+
+.block-map {
+    padding: 5em 2.5em;
+    background-color: var(--color-1, #F8F2E5);
+}
+
+@media screen and (max-width: 1024px) {
+    .block-map {
+        padding: 3em 0.5em;
+    }
+}
+
+.block-map__container {
+    max-width: 75em;
+    margin: 0 auto;
+}
+
+/* Title */
+.block-map-title {
+    max-width: 26em;
+    width: 100%;
+    margin-bottom: 3.375em;
+}
+
+.block-map__title {
+    color: var(--color-2, #03090D);
+    text-transform: uppercase;
+}
+
+@media screen and (max-width: 1024px) {
+    .block-map__title {
+        margin-bottom: 1.5em;
+    }
+}
+
+/* Wrapper — the live Google Maps embed sits inside. */
+.block-map__wrapper {
+    position: relative;
+    width: 100%;
+    border-radius: 0.375em;
+    overflow: hidden;
+    background-color: #e8e4dc;
+    border: 1px solid var(--color-4);
+    box-shadow: 0 1.25em 3em rgba(3, 9, 13, 0.08);
+    aspect-ratio: 16 / 9;
+}
+
+.block-map__iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Overlay button — opens the full map in Google Maps. */
+.block-map__link {
+    position: absolute;
+    right: 1.25em;
+    bottom: 1.25em;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5em;
+    padding: 0.75em 1.5em;
+    border-radius: 0.375em;
+    background: rgba(3, 9, 13, 0.72);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    color: var(--color-1, #F8F2E5);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.75em;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.block-map__link:hover {
+    background: rgba(3, 9, 13, 0.9);
+    transform: translateY(-1px);
+}
+
+.block-map__link:focus-visible {
+    outline: 2px solid var(--color-1, #F8F2E5);
+    outline-offset: 3px;
+}
+
+/* Small screens: keep the button compact and inside the frame. */
+@media screen and (max-width: 600px) {
+    .block-map__wrapper {
+        aspect-ratio: 4 / 3;
+    }
+
+    .block-map__link {
+        right: 0.75em;
+        bottom: 0.75em;
+        padding: 0.6em 1em;
+        font-size: 0.68em;
+    }
+}

@@ -9,6 +9,7 @@
 !.yarn/plugins
 !.yarn/releases
 !.yarn/versions
+/frontend/node_modules
 
 # testing
 /coverage
@@ -16,9 +17,12 @@
 # next.js
 /.next/
 /out/
+/frontend/.next/
+/frontend/out/
 
 # production
 /build
+/frontend/build
 
 # misc
 .DS_Store
@@ -32,6 +36,7 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!/frontend/public/.env*
 
 # vercel
 .vercel
@@ -39,3 +44,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# python / django
+/backend/venv/
+/backend/.venv/
+/backend/__pycache__/
+/backend/**/__pycache__/
+/backend/staticfiles/
+/backend/db.sqlite3
+/backend/.env

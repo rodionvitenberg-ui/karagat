@@ -1,0 +1,135 @@
+/**
+ * Preloader Styles
+ *
+ * Split-tagline + logo mask reveal animation.
+ * Cream overlay that shrinks from top on exit.
+ *
+ * Layout:  "A REFLECTION BETWEEN"  ·  BALLENA  ·  "SEA AND DESERT"
+ *
+ * @package Paisana
+ */
+
+/* ========================================
+   OVERLAY
+   ======================================== */
+
+.preloader {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background-color: var(--color-primary, #F8F2E5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    clip-path: inset(0% 0% 0% 0%);
+    will-change: clip-path;
+}
+
+/* ========================================
+   CONTENT ROW
+   ======================================== */
+
+.preloader__content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 1.5em;
+    max-width: 100%;
+}
+
+/* ========================================
+   PHRASES  (left / right tagline halves)
+   ======================================== */
+
+.preloader__phrase {
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.preloader__phrase-inner {
+    display: block;
+    font-family: var(--font-primary, 'Sweet Sans Pro', sans-serif);
+    font-size: 0.6875em;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--color-secondary, #03090D);
+    white-space: nowrap;
+    will-change: transform;
+}
+
+/* ========================================
+   LOGO  (center – masked reveal)
+   ======================================== */
+
+.preloader__logo {
+    overflow: hidden;
+    flex-shrink: 0;
+    width: 4px;
+}
+
+.preloader__logo-inner {
+    display: block;
+    font-family: var(--font-primary, 'Sweet Sans Pro', sans-serif);
+    font-size: 2.25em;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-secondary, #03090D);
+    white-space: nowrap;
+    padding: 0 0.4em;
+    line-height: 1.1;
+    will-change: transform;
+}
+
+.preloader__logo-inner img {
+    height: 1em;
+    width: auto;
+    display: block;
+}
+
+/* ========================================
+   BODY LOCK
+   ======================================== */
+
+body.is-loading {
+    overflow: hidden;
+}
+
+/* ========================================
+   RESPONSIVE
+   ======================================== */
+
+@media screen and (max-width: 1024px) {
+    .preloader__logo-inner {
+        font-size: 1.75em;
+        letter-spacing: 0.08em;
+        padding: 0 0.3em;
+    }
+
+    .preloader__phrase-inner {
+        font-size: 0.5625em;
+        letter-spacing: 0.04em;
+    }
+}
+
+@media screen and (max-width: 479px) {
+    .preloader__logo-inner {
+        font-size: 1.375em;
+        letter-spacing: 0.06em;
+        padding: 0 0.2em;
+    }
+
+    .preloader__phrase-inner {
+        font-size: 0.4375em;
+        letter-spacing: 0.03em;
+    }
+}
+
+/* ========================================
+   NO-JS SAFETY
+   ======================================== */
+
+.no-js .preloader {
+    display: none;
+}

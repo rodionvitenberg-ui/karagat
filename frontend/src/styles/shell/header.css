@@ -1,0 +1,580 @@
+/**
+ * Header Styles (Site Options)
+ * Tuned for always-visible chrome: frosted bar is never fully transparent,
+ * mega-menu content is always readable when open.
+ */
+
+.block-header {
+    position: fixed;
+    top: 1em;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    z-index: 1000;
+    padding: 0.1875em;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+    max-width: 45em;
+    /* Frosted glass — solid enough that cream logo + white UI stay readable */
+    background-color: rgba(3, 9, 13, 0.62);
+    backdrop-filter: blur(25px) saturate(1.2);
+    -webkit-backdrop-filter: blur(25px) saturate(1.2);
+    height: 3.75em;
+    border-radius: 0.375em;
+    border: 1px solid rgba(255, 254, 253, 0.14);
+    overflow: visible;
+    /* Prevent page animations from dimming the bar */
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.block-header.is-menu-open {
+    background-color: #FFFEFD;
+    border-color: rgba(3, 9, 13, 0.08);
+    /* When open, bar is cream — no need for dark glass */
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+}
+
+@media screen and (max-width: 1024px) {
+    .block-header {
+        padding: 0.5625em;
+        max-width: calc(100% - 1em);
+        top: 0.5em;
+        height: 2.875em;
+    }
+}
+
+.block-header__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    height: 100%;
+    z-index: 20;
+    /* Bar controls always fully opaque */
+    opacity: 1;
+}
+
+@media screen and (max-width: 1024px) {
+    .block-header__container {
+        flex-direction: row;
+    }
+}
+
+.block-header__book-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75em 1.5em;
+    background-color: transparent;
+    color: #FFFEFD;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.75em;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    border-radius: 0.25em;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+    height: 100%;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    opacity: 1 !important;
+    visibility: visible !important;
+    white-space: nowrap;
+}
+
+.block-header__book-btn:hover {
+    color: #03090D;
+    background-color: var(--color-primary, #F8F2E5);
+    border-color: transparent;
+}
+
+.block-header.is-menu-open .block-header__book-btn {
+    color: #03090D;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+}
+
+@media screen and (max-width: 1024px) {
+    .block-header__book-btn {
+        padding: 0 0.5em;
+        border: none;
+        font-size: 0.6875em;
+    }
+}
+
+/* Logo - light/dark versions */
+.block-header__logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    height: 100%;
+    opacity: 1 !important;
+    visibility: visible !important;
+    z-index: 21;
+}
+
+.block-header__logo img {
+    height: 1.75em;
+    width: auto;
+    object-fit: contain;
+    opacity: 1 !important;
+}
+
+/* One logo visible per state: light when closed, dark when .is-menu-open */
+.block-header__logo img.block-header__logo-light {
+    display: block;
+}
+
+.block-header__logo img.block-header__logo-dark {
+    display: none;
+}
+
+.block-header.is-menu-open .block-header__logo img.block-header__logo-light {
+    display: none;
+}
+
+.block-header.is-menu-open .block-header__logo img.block-header__logo-dark {
+    display: block;
+}
+
+/* Fallback text logo when no image */
+.block-header__logo-text {
+    color: #FFFEFD;
+    font-family: var(--font-secondary, serif);
+    font-size: 1.5em;
+    font-weight: 400;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+.block-header.is-menu-open .block-header__logo-text {
+    color: #03090D;
+}
+
+@media screen and (max-width: 1024px) {
+    .block-header__logo img {
+        height: 1.375em;
+    }
+}
+
+/* Hamburger Toggle */
+.block-header__toggle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.3125em;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 1.5em;
+    z-index: 22;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.block-header__toggle-line {
+    display: block;
+    width: 2.5em;
+    height: 1.5px;
+    background-color: #FFFEFD;
+    transition: transform 0.3s ease, opacity 0.3s ease, background-color 0.3s ease;
+    border-radius: 1px;
+}
+
+.block-header.is-menu-open .block-header__toggle-line {
+    background-color: #03090D;
+}
+
+@media screen and (max-width: 1024px) {
+    .block-header__toggle {
+        padding: 0.25em;
+    }
+
+    .block-header__toggle-line {
+        width: 1.75em;
+    }
+}
+
+/* Toggle active state - X animation */
+.block-header.is-menu-open .block-header__toggle-line:first-child {
+    transform: translateY(6px) rotate(45deg);
+}
+
+.block-header.is-menu-open .block-header__toggle-line:nth-child(2) {
+    opacity: 0;
+    transform: scaleX(0);
+}
+
+.block-header.is-menu-open .block-header__toggle-line:last-child {
+    transform: translateY(-6px) rotate(-45deg);
+}
+
+/* Menu Dropdown (mega menu) */
+.block-header__menu {
+    position: absolute;
+    top: calc(100% + 0.375em);
+    left: 0;
+    right: 0;
+    background-color: #FFFEFD;
+    overflow: hidden;
+    height: 0;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 15;
+    border-radius: 0.375em;
+    width: 100%;
+    box-shadow: 0 18px 40px rgba(3, 9, 13, 0.18);
+    border: 1px solid rgba(3, 9, 13, 0.06);
+}
+
+.block-header__menu.is-open {
+    pointer-events: auto;
+}
+
+/* When open, force nav/social readable even if GSAP mid-frame */
+.block-header__menu.is-open .block-header__nav a,
+.block-header__menu.is-open .block-header__social {
+    opacity: 1;
+    transform: none;
+}
+
+.block-header__menu-container {
+    padding: 0.6875em;
+}
+
+@media screen and (max-width: 1024px) {
+    .block-header__menu-container {
+        padding: 5em 1em 2em;
+    }
+}
+
+.block-header__menu-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+}
+
+/* Close Button */
+.block-header__close {
+    position: absolute;
+    top: 1.25em;
+    right: 2.5em;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0.5em;
+    color: var(--color-2, #03090D);
+    display: none;
+}
+
+@media screen and (max-width: 1024px) {
+    .block-header__close {
+        display: block;
+        right: 1em;
+        z-index: 5;
+    }
+}
+
+/* Navigation */
+.block-header__nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75em;
+}
+
+.block-header__nav li {
+    overflow: hidden;
+}
+
+.block-header__nav a {
+    display: block;
+    text-decoration: none;
+    color: var(--color-2, #03090D);
+    font-size: 0.875em;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0.25em 0;
+    /* Start hidden; GSAP + .is-open fallback reveal them */
+    opacity: 0;
+    transform: translateY(20px);
+    transition: color 0.3s ease;
+}
+
+.block-header__nav a:hover {
+    color: var(--color-3, #C2644F);
+}
+
+/* Social Links */
+.block-header__social {
+    margin-top: 1em;
+    opacity: 0;
+    transform: translateY(20px);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75em;
+    flex-direction: column;
+}
+
+.block-header__social a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375em;
+    text-decoration: none;
+    color: var(--color-2, #03090D);
+    font-size: 0.875em;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    transition: color 0.3s ease;
+}
+
+.block-header__social a:hover {
+    color: var(--color-3, #C2644F);
+}
+
+.block-header__social svg {
+    width: 8px;
+    height: 8px;
+    flex-shrink: 0;
+}
+
+/* Menu dropdown image */
+.block-header__menu-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    width: 100%;
+}
+
+/* Logo color change when menu is open */
+.block-header.is-menu-open .block-header__logo {
+    color: var(--color-2, #03090D);
+    z-index: 10;
+}
+
+/* Mobile Menu Adjustments */
+@media screen and (max-width: 1024px) {
+    .block-header__menu {
+        /* Full-feel panel under the bar */
+        max-height: calc(100vh - 4em);
+        overflow-y: auto;
+    }
+
+    .block-header__menu-container {
+        min-height: calc(100vh - 5em);
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        padding-top: 6em;
+    }
+
+    .block-header__nav {
+        gap: 1em;
+    }
+
+    .block-header__nav a {
+        font-size: 0.9375em;
+    }
+}
+
+#wpadminbar {
+    display: none;
+}
+
+html {
+    margin-top: 0 !important;
+}
+
+.header-image {
+    position: relative;
+    overflow: hidden;
+    border-radius: 0.375em;
+    width: 100%;
+}
+
+@media screen and (max-width: 1024px) {
+    .header-image {
+        display: none;
+    }
+}
+
+.header-image__text {
+    position: absolute;
+    z-index: 10;
+    top: 0;
+    left: 0;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15.9375em;
+    color: var(--color-1, #F8F2E5);
+    padding: 0 2.5em;
+    pointer-events: none;
+}
+
+/* Real hotel photo in the mega-menu — readable text over the image. */
+.header-image__text .eyebrow {
+    text-shadow:
+        -1px -1px 0 rgba(3, 9, 13, 0.45),
+        1px -1px 0 rgba(3, 9, 13, 0.45),
+        -1px 1px 0 rgba(3, 9, 13, 0.45),
+        1px 1px 0 rgba(3, 9, 13, 0.45),
+        0 0 1.5em rgba(3, 9, 13, 0.4);
+}
+
+.header-image__text .eyebrow {
+    color: inherit;
+    opacity: 1;
+}
+
+.book-bar {
+    position: absolute;
+    bottom: 1em;
+    left: 0;
+    right: 0;
+    margin: auto;
+    z-index: 100;
+    background-color: var(--color-primary);
+    width: 840px;
+    height: 120px;
+    border-radius: 0.275em;
+    max-width: 100%;
+    display: none;
+}
+
+.home .book-bar {
+    display: block;
+}
+
+@media screen and (max-width: 1024px) {
+    .book-bar {
+        width: 225px;
+        height: 265px;
+        background: none;
+    }
+}
+
+/* Language switcher — compact dropdown, tight against the burger toggle. */
+.block-header__lang {
+    position: relative;
+    margin-left: auto;
+    margin-right: 0.4em;
+    z-index: 23;
+}
+
+.block-header__lang-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35em;
+    padding: 0.25em 0.55em;
+    color: rgba(255, 254, 253, 0.9);
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 0.25em;
+    cursor: pointer;
+    font-size: 0.68em;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    line-height: 1;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+    opacity: 1 !important;
+}
+
+.block-header__lang-toggle:hover,
+.block-header__lang-toggle[aria-expanded="true"] {
+    background-color: rgba(255, 254, 253, 0.15);
+    color: #FFFEFD;
+    border-color: rgba(255, 255, 255, 0.7);
+}
+
+.block-header.is-menu-open .block-header__lang-toggle {
+    color: var(--color-2, #03090D);
+    border-color: rgba(3, 9, 13, 0.35);
+}
+
+.block-header.is-menu-open .block-header__lang-toggle:hover,
+.block-header.is-menu-open .block-header__lang-toggle[aria-expanded="true"] {
+    background-color: rgba(3, 9, 13, 0.08);
+    color: var(--color-2, #03090D);
+    border-color: rgba(3, 9, 13, 0.6);
+}
+
+.block-header__lang-toggle-arrow {
+    transition: transform 0.2s ease;
+    flex-shrink: 0;
+}
+
+.block-header__lang-toggle[aria-expanded="true"] .block-header__lang-toggle-arrow {
+    transform: rotate(180deg);
+}
+
+/* Dropdown column */
+.block-header__lang-menu {
+    position: absolute;
+    top: calc(100% + 0.35em);
+    right: 0;
+    margin: 0;
+    padding: 0.35em;
+    list-style: none;
+    min-width: 6em;
+    background: rgba(3, 9, 13, 0.92);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 254, 253, 0.14);
+    border-radius: 0.375em;
+    box-shadow: 0 12px 28px rgba(3, 9, 13, 0.28);
+}
+
+.block-header__lang-menu li {
+    margin: 0;
+}
+
+.block-header__lang-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.45em 0.75em;
+    color: rgba(255, 254, 253, 0.85);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.68em;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    border-radius: 0.25em;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    opacity: 1 !important;
+}
+
+.block-header__lang-link:hover {
+    background-color: rgba(255, 254, 253, 0.12);
+    color: #FFFEFD;
+}
+
+.block-header__lang-link.is-active {
+    color: #FFFEFD;
+    background-color: rgba(183, 139, 69, 0.35);
+}
+
+@media screen and (max-width: 1024px) {
+    .block-header__lang {
+        margin-right: 0.25em;
+    }
+
+    .block-header__lang-toggle {
+        padding: 0.2em 0.45em;
+        font-size: 0.6em;
+    }
+}

@@ -1,0 +1,68 @@
+/**
+ * Terms Block Styles
+ */
+
+.block-terms__content {
+    padding: 13.9375em 0 9.5625em;
+    max-width: 52.375em;
+    margin: auto;
+}
+@media screen and (max-width: 1024px) {
+    .block-terms__content {
+        padding: 8em 1em 5em;
+        max-width: 100%;
+        margin: auto;
+    }
+}
+
+.block-terms__title {
+    margin-bottom: 5.375em;
+    display: block;
+}
+
+@media screen and (max-width: 1024px) {
+    .block-terms__title {
+        margin-bottom: 2em;
+        display: block;
+    }
+}
+
+.block-terms__description > * + * {
+  margin-top: 2em; /* espaço entre blocos (p, ul, ol, h2...) */
+}
+
+@media screen and (max-width: 1024px) {
+    .block-terms__description > * + * {
+    margin-top: 1em;
+    }
+}
+
+.block-terms__description p {
+  margin: 0; /* zera o padrão */
+}
+
+.block-terms__description p + p {
+  margin-top: 2em; /* espaço entre parágrafos */
+}
+
+@media screen and (max-width: 1024px) {
+    .block-terms__description p + p {
+        margin-top: 1em;
+    }
+}
+
+/* se o editor usar <br>, dá um respiro também */
+.block-terms__description br {
+  display: block;
+  content: "";
+  margin-top: 1em;
+}
+
+.block-terms__description strong,
+.block-terms__description b {
+  font-weight: 700;
+}
+
+
+
+

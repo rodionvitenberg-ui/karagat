@@ -1,0 +1,21 @@
+/* Enter fade for new page (remount via key=pathname). No delayed dual-tree swap. */
+.transition-fade {
+  opacity: 1;
+  animation: page-enter 0.45s ease-out;
+}
+
+@keyframes page-enter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .transition-fade {
+    animation: none;
+  }
+}

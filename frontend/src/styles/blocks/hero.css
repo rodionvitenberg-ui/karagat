@@ -1,0 +1,155 @@
+.block-hero {
+    background: #000;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    padding: 0.75em;
+}
+
+.block-hero__bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+/* Hero carousel slides — only the active one is visible (CSS crossfade). */
+.block-hero__slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    transition: opacity 1.2s ease;
+}
+
+.block-hero__slide.is-active {
+    opacity: 1;
+}
+
+.block-hero__bg-media {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Carousel navigation — restrained, supporting comprehension. */
+.block-hero__nav {
+    position: absolute;
+    left: 1.25em;
+    bottom: 1.25em;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    padding: 0.35em 0.6em;
+    border-radius: 100px;
+    background: rgba(3, 9, 13, 0.35);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+}
+
+.block-hero__nav-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.25em;
+    height: 2.25em;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--color-1, #F8F2E5);
+    cursor: pointer;
+    transition: background-color 0.25s ease, opacity 0.25s ease;
+}
+
+.block-hero__nav-btn:hover {
+    background: rgba(255, 254, 253, 0.14);
+}
+
+.block-hero__nav-btn:focus-visible {
+    outline: 2px solid var(--color-1, #F8F2E5);
+    outline-offset: 2px;
+}
+
+.block-hero__nav-btn svg {
+    width: 1.15em;
+    height: auto;
+}
+
+.block-hero__progress {
+    width: 5.5em;
+    height: 2px;
+    border-radius: 2px;
+    background: rgba(255, 254, 253, 0.22);
+    overflow: hidden;
+}
+
+.block-hero__progress-bar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 0%;
+    background: var(--color-1, #F8F2E5);
+}
+
+/* The progress bar sits inside a relative container to animate width. */
+.block-hero__progress {
+    position: relative;
+}
+
+.block-hero__content {
+    width: 51.5625em;
+    max-width: 100%;
+    z-index: 2;
+    position: relative;
+    color: var(--color-primary);
+}
+
+/* White hero text sits directly on photos — add a soft 4-sided outline
+   so it stays readable over bright skies/buildings. Uses text-shadow
+   (not -webkit-text-stroke) so letterforms keep their weight. */
+.block-hero__title {
+    text-shadow:
+        -1px -1px 0 rgba(3, 9, 13, 0.35),
+        1px -1px 0 rgba(3, 9, 13, 0.35),
+        -1px 1px 0 rgba(3, 9, 13, 0.35),
+        1px 1px 0 rgba(3, 9, 13, 0.35),
+        0 0 1.5em rgba(3, 9, 13, 0.28),
+        0 0.15em 0.5em rgba(3, 9, 13, 0.35);
+}
+
+@media screen and (max-width: 1024px) {
+    .block-hero__content {
+        margin-bottom: 6em;
+    }
+    .block-hero__nav {
+        left: 0.75em;
+        bottom: 0.75em;
+    }
+}
+
+.block-hero__title-word {
+    display: inline-block;
+    overflow: hidden;
+    vertical-align: top;
+}
+
+.block-hero__title-word-inner {
+    display: inline-block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .block-hero__slide {
+        transition: none;
+    }
+}

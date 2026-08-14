@@ -1,0 +1,60 @@
+@import "../styles/main.css";
+@import "../styles/shell/header.css";
+@import "../styles/shell/footer.css";
+@import "../styles/shell/preloader.css";
+@import "../styles/blocks/hero.css";
+@import "../styles/blocks/hero-simple.css";
+@import "../styles/blocks/media-intro.css";
+@import "../styles/blocks/card-content.css";
+@import "../styles/blocks/slider.css";
+@import "../styles/blocks/split-content.css";
+@import "../styles/blocks/text-image.css";
+@import "../styles/blocks/full-image.css";
+@import "../styles/blocks/content-intro.css";
+@import "../styles/blocks/menu.css";
+@import "../styles/blocks/gallery.css";
+@import "../styles/blocks/map.css";
+@import "../styles/blocks/contact.css";
+@import "../styles/blocks/book.css";
+@import "../styles/blocks/book-bar.css";
+@import "../styles/blocks/editorial-section.css";
+@import "../styles/blocks/image-cta.css";
+@import "../styles/blocks/terms.css";
+@import "../styles/transitions.css";
+@import "swiper/swiper.min.css";
+
+/* Baseline resets that WordPress classic themes usually provide */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+}
+
+/* CF7 form baseline (minimal, offline mock) */
+.wpcf7-form .wpcf7-response-output {
+  margin: 1rem 0 0;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--color-4, #779580);
+}
+
+.wpcf7-form.is-demo-sent .wpcf7-response-output {
+  display: block;
+}

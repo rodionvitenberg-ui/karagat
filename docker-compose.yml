@@ -1,0 +1,31 @@
+services:
+  db:
+    image: postgres:17-alpine
+    container_name: ithaki_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ithaki
+      POSTGRES_USER: ithaki
+      POSTGRES_PASSWORD: ithaki
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - ithaki_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ithaki -d ithaki"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    container_name: ithaki_redis
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:6379:6379"
+    volumes:
+      - ithaki_redisdata:/data
+
+volumes:
+  ithaki_pgdata:
+  ithaki_redisdata:

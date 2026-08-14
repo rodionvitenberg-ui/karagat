@@ -1,0 +1,236 @@
+{
+  "about": {
+    "conferenceText1": "Next to the main building stands the Karagat conference annex — a separate space for meetings, seminars and celebrations. It is an extension of the hotel: the same warm light, the same mountains outside the window, and enough room to gather people around a single idea.",
+    "conferenceText2": "The hall adapts easily to any format — from a business meeting to a family celebration. Coffee and breakfasts come from our kitchen, and the hotel rooms are a short walk across the courtyard.",
+    "conferenceTitle": "Karagat Conference Space",
+    "contactTitle": "Get in touch",
+    "description": "The story of Karagat Hotel — a tall building by the mountains, a conference annex beside it, and the kitchen where the morning begins.",
+    "heroEyebrow": "ABOUT",
+    "heroTitle": "A hotel, conference space and kitchen at the foot of the Tien Shan",
+    "kitchenText1": "The morning at Karagat begins in the kitchen. We cook breakfasts ourselves: fresh bread, local cheeses, milk porridge and whatever ripened at the Karakol market that day.",
+    "kitchenText2": "We don't have a set menu — we believe good food comes from conversation. Tell us what you love, and the kitchen adapts: an early departure, a child's portion, a warm soup after a day in the mountains.",
+    "kitchenTitle": "The Karagat Kitchen",
+    "meta": {
+      "description": "Karagat Hotel — a tall building in Karakol, a conference space for events and a home kitchen. Mountains, lake and hospitality.",
+      "title": "About | Karagat Hotel, Karakol"
+    },
+    "section1Text1": "The hotel takes its name from karagat — black currant that grows along the mountain rivers of the Tien Shan. Like this northern berry, our hotel ripens slowly: in quiet, in clear light, surrounded by mountains.",
+    "section1Text2": "Karagat is a tall building in Karakol, on the eastern shore of Issyk-Kul. Many floors, many windows and mountains in every direction. Beside it stands the conference annex, and inside works the kitchen that feeds the whole hotel.",
+    "section1Title": "The story of Karagat",
+    "section2Name": "The Karagat family",
+    "section2Position": "Hotel owners",
+    "section2Text": "We built Karagat as a home for travellers: a place where it's easy to breathe, where you're warmly welcomed, and where you'll always be pointed toward the most beautiful corners of Kyrgyzstan.",
+    "section2Title": "\"A home is where the journey begins\"",
+    "title": "About"
+  },
+  "book": {
+    "details": {
+      "address": "Karakol, Kyrgyzstan",
+      "addressLabel": "LOCATION",
+      "breakfast": "Breakfast from our kitchen",
+      "checkIn": "14:00",
+      "checkInLabel": "CHECK-IN",
+      "checkOut": "12:00",
+      "checkOutLabel": "CHECK-OUT",
+      "freeCancel": "Free cancellation",
+      "phone": "+996 000 000 000",
+      "phoneLabel": "PHONE"
+    },
+    "foot": {
+      "link": "Find us · Location",
+      "text": "Prefer to call? We are glad to hear from you."
+    },
+    "form": {
+      "adults": "Adults*",
+      "bookingSuccess": "Your request has been received. We will contact you shortly.",
+      "checkIn": "Check-in*",
+      "checkOut": "Check-out*",
+      "children": "Children",
+      "cta": "BOOK NOW",
+      "discount": "Discount",
+      "email": "Email*",
+      "errorGeneric": "Could not send your request. Please try again.",
+      "firstName": "First and last name*",
+      "hint": "By pressing «Book now» you agree to the terms of stay. We will contact you to confirm.",
+      "nights": "nights",
+      "notes": "Notes",
+      "notesPlaceholder": "Special requests (children, transfer, late check-in)",
+      "perNight": "per night",
+      "phone": "Phone*",
+      "promoApply": "Apply",
+      "promoCode": "Promo code",
+      "roomType": "Room type*",
+      "roomTypePlaceholder": "Select a room",
+      "subtotal": "Subtotal",
+      "successBody": "We've received your request and will contact you to confirm the booking.",
+      "successTitle": "Request sent!",
+      "title": "Your room",
+      "total": "Total"
+    },
+    "hero": {
+      "eyebrow": "BOOKING",
+      "title": "A room for rest near the mountains"
+    },
+    "intro": {
+      "body": "Choose your dates and room type — we'll take care of the rest. The tall Karagat building stands in the heart of Karakol, and in the morning a breakfast from our kitchen awaits.",
+      "eyebrow": "BOOK A ROOM",
+      "title": "Rest, light and mountains"
+    },
+    "meta": {
+      "description": "Book a room at Karagat Hotel — comfort and quiet in Karakol, Kyrgyzstan. Breakfasts from the home kitchen.",
+      "title": "Booking | Karagat Hotel, Karakol"
+    }
+  },
+  "common": {
+    "error": "Something went wrong",
+    "loading": "Loading…",
+    "ok": "Done"
+  },
+  "footer": {
+    "book": "BOOK NOW",
+    "copyright": "© Karagat Hotel",
+    "description": "Karagat Hotel — a tall building in Karakol, a conference space beside it, and a kitchen that feeds the morning. Mountains and warm hospitality.",
+    "emailPlaceholder": "email*",
+    "location": "Karakol, Kyrgyzstan",
+    "navTitle": "Navigation",
+    "newsletter": "NEWSLETTER",
+    "newsletterName": "first and last name",
+    "newsletterSubscribe": "SUBSCRIBE"
+  },
+  "gallery": {
+    "closeAria": "Close gallery",
+    "ctaButton": "View rooms",
+    "ctaTitle": "A quiet room to wake up near the mountains",
+    "description": "Photos of Karagat Hotel: rooms, conference space, kitchen and the Karakol area.",
+    "filterAll": "View all",
+    "filterConference": "Conference",
+    "filterExterior": "Building & yard",
+    "filterKitchen": "Kitchen",
+    "filterLabel": "Filter",
+    "filterRooms": "Rooms",
+    "filterSpaces": "Lobbies",
+    "galleryTitle": "Karagat Hotel",
+    "heroEyebrow": "GALLERY",
+    "heroTitle": "A tall building, a conference beside it, and a kitchen where the morning begins",
+    "lightboxLabel": "Gallery",
+    "meta": {
+      "description": "Karagat Hotel gallery: rooms, conference halls, kitchen and views of Karakol and Issyk-Kul.",
+      "title": "Gallery | Karagat Hotel, Karakol"
+    },
+    "nextAria": "Next image",
+    "prevAria": "Previous image",
+    "title": "Gallery",
+    "viewMore": "View more"
+  },
+  "header": {
+    "aria": {
+      "close": "Close menu",
+      "logo": "Karagat Hotel — back to home",
+      "toggle": "Open menu"
+    },
+    "bookNow": "BOOK NOW",
+    "taglineLeft": "Mountains. Lake.",
+    "taglineRight": "Hospitality"
+  },
+  "home": {
+    "contactAddress": "Karakol, Kyrgyzstan",
+    "contactCheckInOut": "CHECK-IN 14:00 · CHECK-OUT 12:00",
+    "contactPhone": "PHONE +996 000 000 000",
+    "heroImageAlt": "The Karagat hotel building from outside",
+    "heroNextAria": "Next hotel view",
+    "heroPrevAria": "Previous hotel view",
+    "heroProgressAria": "Hotel carousel progress",
+    "heroSliderAria": "Hotel views carousel",
+    "heroTitle": "Karagat Hotel — a tall home by the mountains",
+    "metaDescription": "Karagat Hotel in Karakol — a tall building by the mountains, a conference space for events and a home kitchen.",
+    "metaTitle": "Karagat Hotel | Karakol, Kyrgyzstan",
+    "moreButton": "more",
+    "section1Body": "The tall Karagat building stands in the centre of Karakol, at the foot of the Tien Shan. Many floors, mountains from every window, and beside it — the conference annex and the kitchen that feeds the whole hotel.",
+    "section1Eyebrow": "HOTEL BY THE MOUNTAINS",
+    "section1ImageAlt": "Karagat hotel room",
+    "section1Title": "A tall home where the mountains begin outside the window",
+    "section2Body": "Bright rooms on the upper floors, warm light and quiet — ideal conditions for rest in Karakol.",
+    "section2Button": "View rooms",
+    "section2Eyebrow": "Rooms",
+    "section2Title": "Rooms for rest",
+    "section3Body": "Beside the hotel stands the conference annex — a separate space for meetings, seminars and celebrations. Karagat's continuation beyond the walls of the main building.",
+    "section3Button": "VIEW GALLERY",
+    "section3Eyebrow": "CONFERENCE",
+    "section3Title": "A space for gatherings beside the hotel",
+    "section4Body": "Karagat Hotel is a family hotel in Karakol that answers to its context: mountains, light and the way people come together.",
+    "section4Button": "About Karagat",
+    "section4Eyebrow": "About",
+    "section4Title": "Hospitality that feels natural",
+    "section5Eyebrow": "CONTACTS & LOCATION",
+    "section5Title": "A place where mountains and rest meet",
+    "slide1Body": "A cosy room for two",
+    "slide1Title": "Standard Room",
+    "slide2Body": "Conference hall inside the annex",
+    "slide2Title": "Conference",
+    "slide3Body": "The bright hotel lobby",
+    "slide3Title": "Lobby",
+    "slide4Body": "The hotel building from outside",
+    "slide4Title": "Karagat Building",
+    "sliderNextAria": "Next",
+    "sliderPrevAria": "Previous",
+    "viewButton": "view"
+  },
+  "location": {
+    "addressBlock": "Karakol, Kyrgyzstan<br />on the eastern shore of Issyk-Kul",
+    "contactTitle": "Get in touch",
+    "ctaButton": "View rooms",
+    "ctaTitle": "A quiet room to wake up near the mountains",
+    "description": "How to get to Karagat Hotel in Karakol.",
+    "heroEyebrow": "LOCATION AND HOURS",
+    "heroTitle": "The tall Karagat building in the centre of Karakol",
+    "hoursBlock": "Reception: open around the clock.<br />Check-in after 14:00 · Check-out by 12:00.",
+    "mapAria": "Map — how to get to Karagat",
+    "mapsButton": "Google Maps",
+    "mapTitle": "Find your way to Karagat",
+    "meta": {
+      "description": "Karagat Hotel in Karakol, Kyrgyzstan. Address, directions and reception hours.",
+      "title": "Location | Karagat Hotel, Karakol"
+    },
+    "title": "Location"
+  },
+  "preloader": {
+    "phraseLeft": "Mountains. Lake.",
+    "phraseRight": "Hospitality"
+  },
+  "rooms": {
+    "amenitiesTitle": "Amenities",
+    "bedsLabel": "Beds",
+    "ctaButton": "View rooms and book",
+    "ctaEyebrow": "Book",
+    "ctaTitle": "A room on a high floor — and mountains outside the window",
+    "detailsTitle": "Room details",
+    "footerNote": "Prices are per night in soms (KGS). Check-in {checkIn} · Check-out {checkOut}. Free cancellation up to 48 hours before arrival.",
+    "guestsLabel": "Guests",
+    "guestsValue": "Adults and children",
+    "heroEyebrow": "Rooms",
+    "heroTitle": "Bright rooms on the upper floors of Karagat",
+    "intro": "Four calm room types in the centre of Karakol — bright, quiet and made for rest.",
+    "meta": {
+      "description": "Four room types at Karagat Hotel — Standard, Deluxe, Suite and Family. Prices per night in soms.",
+      "title": "Rooms & Suites | Karagat Hotel, Karakol"
+    },
+    "perNight": "per night",
+    "sizeLabel": "Size"
+  },
+  "site": {
+    "address": "Karakol, Kyrgyzstan",
+    "checkIn": "14:00",
+    "checkOut": "12:00",
+    "description": "Karagat Hotel in Karakol — a tall building by the mountains, a conference space and a home kitchen.",
+    "name": "Karagat Hotel",
+    "nav": {
+      "about": "About",
+      "gallery": "Gallery",
+      "home": "Home",
+      "location": "Location",
+      "rooms": "Rooms"
+    },
+    "phone": "+996 000 000 000",
+    "title": "Karagat Hotel | Karakol, Kyrgyzstan"
+  }
+}
